@@ -1,0 +1,16 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+ body {
+  margin: 0;
+   font-family: "Lobster Two", sans-serif !important;
+   background-image: url(../public/images/78b8fe9b1f61a2112341f4e118933561.jpg) !important;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
